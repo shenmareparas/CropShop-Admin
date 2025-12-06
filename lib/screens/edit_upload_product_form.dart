@@ -366,27 +366,28 @@ class _EditOrUploadProductScreenState extends State<EditOrUploadProductScreen> {
                       width: size.width * 0.4 + 10,
                       height: size.width * 0.4,
                       child: DottedBorder(
-                          color: Colors.blue,
-                          radius: const Radius.circular(12),
+                          // color: Colors.blue,
+                          // radius: const Radius.circular(12),
+                          // gap: 3,
                           child: Center(
-                            child: Column(
-                              crossAxisAlignment: CrossAxisAlignment.center,
-                              mainAxisAlignment: MainAxisAlignment.center,
-                              children: [
-                                const Icon(
-                                  Icons.image_outlined,
-                                  size: 80,
-                                  color: Colors.blue,
-                                ),
-                                TextButton(
-                                  onPressed: () {
-                                    localImagePicker();
-                                  },
-                                  child: const Text("Pick Product image"),
-                                ),
-                              ],
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.center,
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          children: [
+                            const Icon(
+                              Icons.image_outlined,
+                              size: 80,
+                              color: Colors.blue,
                             ),
-                          )),
+                            TextButton(
+                              onPressed: () {
+                                localImagePicker();
+                              },
+                              child: const Text("Pick Product image"),
+                            ),
+                          ],
+                        ),
+                      )),
                     )
                   ] else ...[
                     ClipRRect(
